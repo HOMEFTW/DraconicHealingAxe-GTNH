@@ -1,5 +1,15 @@
 # 开发日志
 
+## 2026-11-30：0.2.1-beta 发布构建
+
+- 为 GTNH `2.9.2` 新增 README，说明护甲触发、营养联动和安装方法。沿用不带 `v` 前缀的预发布标签。
+- JDK 25 完整构建和 10 项测试通过，核验 `draconichealingaxe-0.2.1-beta.jar` 的版本和新版 Nutrition 入口；游戏内触发和同步待实测。
+
+## 2026-11-30：升级 GTNH 2.9.2
+
+- 对齐 AppleCore `3.3.13`、Draconic Evolution `1.5.37-GTNH` 和 Nutrition `1.0.3`。营养联动改用公开的 `INutritionManager`；游戏未加载 Nutrition 时使用空适配器。
+- 保留每次向 50% 移动 1 点的营养平衡规则。JDK 25 的 `gradlew.bat build` 和 10 项单元测试通过，游戏内回血、饥饿和营养联动待实测。
+
 ## 2026-06-09：发布 0.2.0-beta
 
 ### 已完成

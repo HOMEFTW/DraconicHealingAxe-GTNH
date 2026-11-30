@@ -1,5 +1,5 @@
 elytraModpackVersion {
-    gtnhVersion = "2.9.0-beta-1"
+    gtnhVersion = "2.9.2"
     // elytra-conventions v1.1.x treats this as useCache; true lets the local manifest cache be used.
     manifestNoCache = true
     attachManifestVersionToJar = false
@@ -8,7 +8,7 @@ elytraModpackVersion {
 dependencies {
     implementation(gtnhDev("AppleCore")) { transitive = false }
     runtimeOnlyNonPublishable(gtnhDev("Draconic-Evolution")) { transitive = false }
-    runtimeOnlyNonPublishable(gtnhDev("Nutrition")) { transitive = false }
+    devOnlyNonPublishable(gtnhDev("Nutrition")) { transitive = false }
 
     testImplementation('org.junit.jupiter:junit-jupiter-api:5.10.2')
     testRuntimeOnly('org.junit.jupiter:junit-jupiter-engine:5.10.2')
